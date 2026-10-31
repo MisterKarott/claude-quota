@@ -9,7 +9,7 @@ Bash (script statusline), `jq` (parsing JSON), Markdown (skill).
 ## Architecture
 - `.claude-plugin/plugin.json` — manifeste du plugin (nom, version, description, auteur) ; pas de `marketplace.json`, retiré (installation via clone Git)
 - `scripts/quota-statusline.sh` — script de statusline, 3 lignes, couleur ANSI 256 par segment (désactivable via `NO_COLOR=1`)
-  - mode `--mode bar` (par défaut, barres + couleur) et `--mode text` (texte brut, pas de couleur, utilisé par le skill)
+  - mode `--mode bar` (par défaut, barres + couleur ; 5h/7j affichent le quota restant, contexte le % utilisé) et `--mode text` (texte brut, pas de couleur, utilisé par le skill)
   - mode interne `--refresh-balance` : rafraîchit en arrière-plan le cache du solde extra usage
 - `skills/quota/SKILL.md` — skill `/quota`, vue détaillée des rate limits sous forme de tableau
 - `assets/` — illustrations SVG couleur du README (GitHub ne rend pas les codes ANSI dans les blocs Markdown)

@@ -171,17 +171,24 @@ if [[ -n "$ctx_real_pct" ]]; then
 fi
 
 # ── Line 2: 5h window │ 7d window
+# Bar mode shows remaining quota (100 - used); text mode keeps used % for /quota.
+remaining() {
+  local p="${1%.*}"; p=${p:-0}
+  [[ "$MODE" == "bar" ]] && p=$(( 100 - p ))
+  (( p < 0 )) && p=0
+  echo "$p"
+}
 line2=""
 sep2=false
 if [[ -n "$five_h" ]]; then
-  seg="5h:$(render_bar "$five_h")"
+  seg="5h:$(render_bar "$(remaining "$five_h")")"
   [[ -n "$five_h_resets" ]] && seg+=" ↺ $(render_reset "$five_h_resets")"
   line2+="$(c "$C_5H" "$seg")"
   sep2=true
 fi
 if [[ -n "$seven_d" ]]; then
   $sep2 && line2+=" $(c "$C_SEP" "│") "
-  seg="7j:$(render_bar "$seven_d")"
+  seg="7j:$(render_bar "$(remaining "$seven_d")")"
   [[ -n "$seven_d_resets" ]] && seg+=" ↺ $(render_reset "$seven_d_resets")"
   line2+="$(c "$C_7D" "$seg")"
   sep2=true

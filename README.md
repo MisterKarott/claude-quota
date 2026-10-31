@@ -19,7 +19,7 @@ Claude Code caps usage on two windows, whatever the subscription:
 - **5h window** — tokens consumed over the last 5 hours
 - **7d window** — tokens consumed over the last 7 days
 
-`claude-quota` shows the model, context usage, rate limits, time until reset, and remaining extra-usage balance in **real time** in your Claude Code statusline — across three lines, in color (one color per segment).
+`claude-quota` shows the model, context usage, remaining rate-limit quota (bars empty as you consume the 5h/7d windows), time until reset, and remaining extra-usage balance in **real time** in your Claude Code statusline — across three lines, in color (one color per segment).
 
 Why three lines instead of one: it takes up less width, so it stays readable when working with several terminal windows side by side. On a single line, information ends up truncated as soon as the window gets narrow — on three lines, everything stays fully visible.
 

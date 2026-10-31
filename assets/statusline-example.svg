@@ -17,13 +17,13 @@
   <!-- Line 2: 5h window | 7d window -->
   <text x="20" y="86" fill="#87d7d7">5h:</text>
   <rect x="54" y="72" width="100" height="12" rx="3" fill="#3a3a4a"/>
-  <rect x="54" y="72" width="62" height="12" rx="3" fill="#87d7d7"/>
-  <text x="162" y="86" fill="#87d7d7">62% ↺ 1h23</text>
+  <rect x="54" y="72" width="38" height="12" rx="3" fill="#87d7d7"/>
+  <text x="162" y="86" fill="#87d7d7">38% ↺ 1h23</text>
   <text x="270" y="86" fill="#6c6c6c">│</text>
   <text x="286" y="86" fill="#ff87af">7d:</text>
   <rect x="320" y="72" width="100" height="12" rx="3" fill="#3a3a4a"/>
-  <rect x="320" y="72" width="28" height="12" rx="3" fill="#ff87af"/>
-  <text x="428" y="86" fill="#ff87af">28% ↺ 5j10h</text>
+  <rect x="320" y="72" width="72" height="12" rx="3" fill="#ff87af"/>
+  <text x="428" y="86" fill="#ff87af">72% ↺ 5j10h</text>
 
   <!-- Line 3: model | cost | balance -->
   <text x="20" y="114" xml:space="preserve">
